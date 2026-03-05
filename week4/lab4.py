@@ -7,7 +7,7 @@ GPIO.setmode(GPIO.BCM)
 ledpin = 17
 
 GPIO.setup(ledpin,GPIO.OUT)
-hz = 1000
+hz = 1000 #frequency in Hz
 brightness = 50 #0-100
 pwm_led1 = GPIO.PWM(ledpin, hz)
 pwm_led1.start(brightness)
